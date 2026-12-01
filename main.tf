@@ -12,6 +12,14 @@ resource "azurerm_subnet" "subnet" {
   private_endpoint_network_policies             = lookup(each.value, "private_endpoint_policies", "Enabled")
   default_outbound_access_enabled               = lookup(each.value, "default_outbound_access", true)
 
+  dynamic "ip_address_pool" {
+    for_each = each.value.ip_address_pool == null ? [] : [each.value.ip_address_pool]
+    content {
+      id                     = ip_address_pool.value.id
+      number_of_ip_addresses = ip_address_pool.value.number_of_ip_addresses
+    }
+  }
+
   dynamic "delegation" {
     for_each = lookup(each.value, "delegations", [])
     content {
@@ -70,6 +78,7 @@ module "nat_gateway" {
   deployment_mode          = var.deployment_mode
   sku                      = each.value.sku_name
   nat_gateway_idle_timeout = each.value.nat_gateway_idle_timeout
+  zones                    = each.value.zones
   extra_tags               = var.extra_tags
 }
 

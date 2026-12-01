@@ -11,7 +11,7 @@ This example demonstrates how to use Terraform to deploy an Azure NAT Gateway wi
 | Name      | Version   |
 |-----------|-----------|
 | Terraform | >= 1.6.6  |
-| azurerm   | >= 3.116.0|
+| azurerm   | >= 5.0|
 
 ---
 
@@ -19,7 +19,7 @@ This example demonstrates how to use Terraform to deploy an Azure NAT Gateway wi
 
 | Name     | Version   |
 |----------|-----------|
-| azurerm  | >= 3.116.0|
+| azurerm  | >= 5.0|
 
 ---
 

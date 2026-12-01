@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+### Changed
+- Require AzureRM provider `>= 5.0` for the current subnet IPAM pool and service endpoint block syntax.
+
 ## [v1.0.3] - 2026-08-25
 ### :bug: Bug Fixes
 - [`228b97b`](https://github.com/terraform-az-modules/terraform-azurerm-subnet/commit/228b97bfe4513f5725f89394cedbe31ea8918e5a) - consolidate versions.tf, remove provider_meta, upgrade to azurerm >= 4.0 *(commit by [@anmolnagpal](https://github.com/anmolnagpal))*

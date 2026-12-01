@@ -11,7 +11,7 @@ This example demonstrates how to use the `terraform-azure-subnet` module to depl
 | Name      | Version   |
 |-----------|-----------|
 | Terraform | >= 1.6.6  |
-| Azurerm   | >= 3.116.0 |
+| Azurerm   | >= 5.0 |
 
 ---
 
